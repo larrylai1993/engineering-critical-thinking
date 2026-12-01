@@ -1,0 +1,15 @@
+{
+  "name": "engineering-critical-thinking",
+  "description": "A skill that keeps the human engineer thinking during consequential technical decisions.",
+  "owner": {
+    "name": "Larry Lai",
+    "url": "https://github.com/larrylai1993"
+  },
+  "plugins": [
+    {
+      "name": "engineering-critical-thinking",
+      "source": "./",
+      "description": "Keep the human engineer thinking during consequential technical decisions."
+    }
+  ]
+}

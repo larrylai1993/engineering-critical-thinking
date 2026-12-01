@@ -1,0 +1,13 @@
+{
+  "name": "engineering-critical-thinking",
+  "version": "0.1.0",
+  "description": "Keep the human engineer thinking during consequential technical decisions: gate by risk, hypothesis first, expose AI-made decisions, and check understanding with scenario questions before asking for a decision.",
+  "author": {
+    "name": "Larry Lai",
+    "url": "https://github.com/larrylai1993"
+  },
+  "homepage": "https://github.com/larrylai1993/engineering-critical-thinking",
+  "repository": "https://github.com/larrylai1993/engineering-critical-thinking",
+  "license": "MIT",
+  "keywords": ["critical-thinking", "decision-making", "architecture", "cognitive-debt", "ai-collaboration"]
+}
