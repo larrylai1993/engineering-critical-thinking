@@ -99,4 +99,4 @@ AI 越來越強，產出越來越完整，人就越容易不知不覺把 AI 的�
 
 做法是先判斷風險。低風險的事 AI 直接做，不問問題；高風險的決策才在四個時間點停下來：問題進來時先問前提、請你先猜；給建議前講清楚它替你做了哪些決定、哪些限制只是偏好、哪些數字是估的；請你決定前用情境題確認你懂；決定後記下理由和重新評估的條件。
 
-靈感來自 Addy Osmani 的文章〈Critical thinking when agents do the work〉。
+靈感來自 Addy Osmani 的文章〈[Critical thinking when agents do the work](https://x.com/addyosmani/status/2117512471930167377)〉。
