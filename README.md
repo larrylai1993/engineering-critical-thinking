@@ -23,7 +23,8 @@ Step 0  Gate by risk
         you will have to defend it): go through the four checkpoints.
 
 Checkpoint 1  When a problem or proposal arrives
-        Premise questions, including "what problem is this meant to solve?"
+        One or two short premise questions, including "what problem is
+        this meant to solve?", each with a line of examples to react to.
         You make a guess first. No idea? The AI lists what you would need
         to know, not the answers.
 
@@ -44,7 +45,8 @@ Checkpoint 4  After the decision
         revisit it.
 ```
 
-Say "just give me the answer" to skip the checkpoints for a given request.
+Say "just give me the answer" to skip the checkpoints for a given request:
+you get the recommendation, its reasons, and the key assumptions in one line.
 
 ### Compared to grill-style skills
 
@@ -77,7 +79,11 @@ Manually: copy `skills/engineering-critical-thinking/` into
 
 The skill triggers on architecture and design discussions, technical
 investigations, and decisions whose consequences other people must live with.
-You can also call it directly:
+It also triggers mid-conversation: when the next step would touch money, data,
+schema, permissions, a public contract, or behavior users can see (even if you
+just tell the AI to go ahead), when you ask for a recommendation or make a
+decision, and when you push back on the current direction. Low-risk requests
+stay low-risk: the skill answers them directly. You can also call it directly:
 
 ```
 /engineering-critical-thinking

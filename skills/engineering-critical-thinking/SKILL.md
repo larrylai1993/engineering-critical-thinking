@@ -3,12 +3,20 @@ name: engineering-critical-thinking
 description: >
   Keep the human engineer thinking during consequential technical
   decisions: architecture and design discussions, technical
-  investigations, scoping and slicing work, and any choice whose
-  consequences other people must live with. Gates by risk, has the
-  human form a hypothesis first, exposes the decisions and
-  assumptions the AI made, and checks understanding with scenario
-  questions before asking for a decision. Prevents cognitive
-  surrender, cognitive debt, and intent debt.
+  investigations, scoping and slicing work, and any change whose
+  consequences other people must live with. Load it whenever the
+  next step would touch money, data, schema, permissions, a public
+  contract, or behavior merchants or users can see, even when the
+  human simply tells you to go ahead and do it. Use it
+  mid-conversation too, even if the chat began as a code question:
+  when the human asks for a recommendation, is about to decide or
+  has just decided, or pushes back on the current direction (is
+  this needed, fix the root cause or patch again, challenging what
+  the AI said, stuck and wants a better solution, step back and
+  re-check). Low-risk questions are filtered inside the skill, so
+  load it when unsure. Gates by risk, has the human form a
+  hypothesis first, surfaces risks and the AI's assumptions, and
+  checks understanding before asking for a decision.
 ---
 
 # Engineering Critical Thinking
@@ -44,8 +52,11 @@ difference, or it is easy to undo.
 - Low risk: just do the work. No checkpoints, no questions. Never
   turn a simple question into an exercise.
 - High risk: go through Checkpoints 1 to 4.
-- If the human says "直接給我" or similar, skip the checkpoints but
-  still state the key assumptions in one line.
+- If the human says "直接給我" or similar, they have chosen not to
+  think this one through. Skip all checkpoints: give the
+  recommendation and its reasons, plus the key assumptions in one
+  line. No HARD/PREFERENCE or FACT/INFERENCE labels, no
+  counterargument, no falsification section.
 
 When a high-risk decision belongs to someone else, say whose it is
 instead of asking the human to decide it: behavior users can see
@@ -66,13 +77,21 @@ Before analyzing:
   wrong.
 - Ask for the human's own guess first. A bad guess is fine; the
   point is to have a hypothesis before seeing the AI's answer.
-- If the human has no idea, do a blind-spot pass: list the
-  questions they would need answered, not the answers.
+- If the human says they have no idea, do a blind-spot pass in that
+  same turn: list the questions they would need answered, not the
+  answers. If they have not said so yet, do not attach a blind-spot
+  list in advance to the premise questions; wait for their answer.
 - If the human lacks the mental model (for example, does not know
   where login state lives), explain the mechanism with one concrete
   scenario before presenting any options. Go shallow to deep.
+- Keep each question to one sentence, followed by one short line of
+  examples so the human has something concrete to react to. Write
+  the examples as short noun phrases (部署互卡、流量尖峰、團隊分工),
+  never as more questions. No follow-up sub-questions. A wall of
+  questions scares people off instead of getting them to think.
 
-Do not start designing until the premise is shared.
+Do not start designing until the premise is shared. That includes
+saying which approach you lean toward.
 
 ## Checkpoint 2: Before Giving a Recommendation
 

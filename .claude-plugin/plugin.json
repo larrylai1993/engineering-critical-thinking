@@ -1,6 +1,6 @@
 {
   "name": "engineering-critical-thinking",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Keep the human engineer thinking during consequential technical decisions: gate by risk, hypothesis first, expose AI-made decisions, and check understanding with scenario questions before asking for a decision.",
   "author": {
     "name": "Larry Lai",
